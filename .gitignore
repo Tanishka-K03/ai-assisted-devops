@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Node / frontend
+node_modules/
+dist/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Python packaging
+*.egg-info/
